@@ -20,7 +20,7 @@ The 8.14-inch E-Paper (E) is a full-color e-ink screen with a resolution of 1024
 │   ├── Arduino_R4/             # Arduino UNO R4 example
 │   ├── ESP32/                  # ESP32 example
 │   ├── ESP32-S3/               # ESP32-S3 example
-│   ├── RaspberryPi_JetsonNano/ # Raspberry Pi and Jetson Nano examples
+│   ├── RaspberryPi/            # Raspberry Pi examples
 │   └── STM32-F103ZET6/         # STM32 example
 ├── hardware/
 │   └── schematics/             # Hardware schematics

@@ -20,7 +20,7 @@
 │   ├── Arduino_R4/             # Arduino UNO R4 示例
 │   ├── ESP32/                  # ESP32 示例
 │   ├── ESP32-S3/               # ESP32-S3 示例
-│   ├── RaspberryPi_JetsonNano/ # Raspberry Pi 和 Jetson Nano 示例
+│   ├── RaspberryPi/            # Raspberry Pi 示例
 │   └── STM32-F103ZET6/         # STM32 示例
 ├── hardware/
 │   └── schematics/             # 硬件原理图
